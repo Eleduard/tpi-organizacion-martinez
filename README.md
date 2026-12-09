@@ -3,3 +3,5 @@
 
 Haciendo los laboratorios
 Soy Eduardo
+
+Estado del proyecto: Entrega 2 en preparación.
