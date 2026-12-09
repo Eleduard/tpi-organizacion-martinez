@@ -4,4 +4,4 @@
 Haciendo los laboratorios
 Soy Eduardo
 
-Estado del proyecto: en curso.
+Estado del proyecto: Entrega 1 aprobada.
